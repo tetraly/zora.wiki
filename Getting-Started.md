@@ -1,9 +1,8 @@
-Here is some information on what you'll need to start playing ZORA.
+Flags
+# Dungeon Items
 
-Access the latest stable version [here.](https://zora.gg)
+# Misc
 
-Check out the multi platform tracking options [here.](https://github.com/TheGobOne/ZoraTracker) (Windows, Linux, Mac, and Web App).
+# ZORA Extras
 
-You can also play beta flags that are currently in testing at the [Beta Page](https://zora.gg/test).
-
-Lastly, join us at the [Discord](https://discord.com/invite/zescSjDtme) to ask any questions or get any clarifications from the community & to play with others!
+# Look and Feel
