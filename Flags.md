@@ -10,11 +10,11 @@ All Compasses: With it on, new game starts with every level's compass; with it o
 
 # Misc
 ## Spoiler Log Detail: How much the spoiler log tells 
-### None: No log.
-### Basic: What the original randomizer's log tells.
-### Medium: Basic Level, AND where each major item is inside its level. 
-### Full: Medium, AND the levels' layouts. 
-### Random: Basic, Medium or Full, per seed. 
+None: No log.
+Basic: What the original randomizer's log tells.
+Medium: Basic Level, AND where each major item is inside its level. 
+Full: Medium, AND the levels' layouts. 
+Random: Basic, Medium or Full, per seed. 
 Note: 
 1. Each level changes the seed: the same seed number gives a different game at each level.
 2. Every level but None is beta, with a tracker file to download beside the log. 
@@ -25,8 +25,8 @@ Note:
 ### Shop Items in the Item Pool
 ### Randomize Magical Sword
 ### Magical-sword hearts 
-#### Follow Z1R: Follow what is in the box Magical Sword Hearts on the Shops Tab.
-#### 10-14
+Follow Z1R: Follow what is in the box Magical Sword Hearts on the Shops Tab.
+10-14: Select a range from a drop down
 ### Randomize Letter
 ### Allow Triforces in Stairways
 ### Add L4 Sword
