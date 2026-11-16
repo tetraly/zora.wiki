@@ -1,6 +1,6 @@
 Welcome to the ZORA wiki!
 
-Our goal here is to explain the features and techniques specifically geared towards the flags located on the ZORA extras tab, and any flags not found in the Z!R Randomizer Program. 
+Our goal here is to explain the features and techniques specifically geared towards the flags located on the ZORA extras tab, and any flags not found in the Z1R Randomizer Program. 
 
 Visit us at Zora.gg to get started today!
 
