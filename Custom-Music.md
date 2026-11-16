@@ -3,7 +3,7 @@ Custom Music adds a new twist to playing ZORA with the ability to customize or r
 #Libraries
 For copyright reasons music tracks are not included in the randomizer and must be manually supplied through library files. These are [JSON5](https://json5.org/) files which contain [FamiTracker](https://github.com/Dn-Programming-Core-Management/Dn-FamiTracker) modules in .bin format - the binary format resulting from exporting FTMs through Dn-FamiTracker, and the same format used in FT NSFs. However, the library files also contain metadata about where in the seed each track may be used by the randomizer.
 
-There isn't a standard place to find library files for already stated reasons, but they will probably be passed around on Discord and elsewhere. Note that while the library format is the same for multiple randomizers (e.g. the [Mega Man 2 Randomizer](https://github.com/squid-man/MegaMan2Randomizer2)), libraries for one randomizer require metadata changes to work with another; see the next section for more information about this.
+Note that while the library format is the same for multiple randomizers (e.g. the [Mega Man 2 Randomizer](https://github.com/squid-man/MegaMan2Randomizer2)), libraries for one randomizer require metadata changes to work with another.
 
 #Tools
 ## [NES Custom Music Tool](https://github.com/TheGobOne/NES-Custom-Music-Tool)
