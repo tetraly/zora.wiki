@@ -10,9 +10,7 @@ Visit us at Zora.gg to get started today!
 
 
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/1b37972d-3d7b-4843-a8c5-a4f081e8147b?raw=true" alt="ZORA Image"/>
+</p>
 
-
-
-
-
-<img width="512" height="512" alt="download" src="https://github.com/user-attachments/assets/c7bba95f-fc6c-4618-bf56-2124c711e088" />
