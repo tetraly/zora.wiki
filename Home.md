@@ -4,7 +4,7 @@
 </p>
 Our goal here is to explain the features and techniques specifically geared towards the flags located on the ZORA extras tab, and any flags not found in the Z1R Randomizer Program. 
 
-Visit us at Zora.gg to get started today!
+Visit us at [Zora.gg](https://zora.gg) to get started today!
 
 # Getting Started
 Here is some information on what you'll need to start playing ZORA.
