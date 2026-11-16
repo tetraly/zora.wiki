@@ -9,12 +9,12 @@ All Maps: With it on, new game starts with every level's map; with it off, maps 
 All Compasses: With it on, new game starts with every level's compass; with it off, compasses are found as usual.
 
 # Misc
-Spoiler Log Detail: How much the spoiler log tells 
-## None: No log.
-## Basic: What the original randomizer's log tells.
-## Medium: Basic Level, AND where each major item is inside its level. 
-## Full: Medium, AND the levels' layouts. 
-## Random: Basic, Medium or Full, per seed. 
+## Spoiler Log Detail: How much the spoiler log tells 
+### None: No log.
+### Basic: What the original randomizer's log tells.
+### Medium: Basic Level, AND where each major item is inside its level. 
+### Full: Medium, AND the levels' layouts. 
+### Random: Basic, Medium or Full, per seed. 
 Note: 
 1. Each level changes the seed: the same seed number gives a different game at each level.
 2. Every level but None is beta, with a tracker file to download beside the log. 
