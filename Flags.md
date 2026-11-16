@@ -85,7 +85,7 @@ Follow Z1R: Follow what is in the box Magical Sword Hearts on the Shops Tab.
 
 ### Like-Like Eats Rupees
 
-### ### Recorder Warping
+### Recorder Warping
 
 ### Oops All Enemies
 
