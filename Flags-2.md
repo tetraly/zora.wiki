@@ -4,7 +4,11 @@ These flags will change how items are located, added, changed, and/or distribute
 ### Progressive Items
 Swords, candles, arrows, rings, boomerangs, and pegasus boots upgrade one level at a time: each one found or bought gives the next level you lack. A shop sells each upgrade once.
 Example: You will need to find/purchase the wood arrows to be able to find/purchase the silver arrows. 
+
 ### Shop Items in the Item Pool
+The wooden arrows, blue candle, blue ring and bait join the shuffled major items, one bait for each hungry Goriya. 
+
+A shop may sell the item that takes their place. With one Goriya, the other shop's bait becomes a fairy costing 20-40 rupees. Bait stacks, and the logic counts it only once every bait is found, so no Goriya can eat the one another needs.
 
 ### Randomize Magical Sword
 
@@ -52,12 +56,35 @@ You can carry four potions instead of two.
 The magical boomerang deals 1 HP of damage as well as stunning.
 
 ### Pegasus Boots
+The boomerang becomes the Pegasus Boots and the magical boomerang the Magical Boots. 
+
+With them on B, hold B and a direction to run: the Pegasus Boots charge for half a second, then run about a third faster than walking; the Magical Boots run about three quarters faster at once. 
+
+Release B to walk. 
+
+*The file saved after the ending holds the Magical Boots. 
+*Needs Magical Boomerang Does 1 HP Damage off. 
+*With a custom-sprite ROM, a custom sprite in the boomerang's tiles is replaced by the boot.
 
 ### Swap Swords and Rings
+The White Sword and the Blue Ring trade places wherever they were placed, and so do the Magical Sword and the Red Ring: the White Sword is sold where the Blue Ring was, at its price, and the magical-sword cave offers the Red Ring for its hearts. 
+
+Each cave keeps its heart requirement, and the hints name displays what was shuffled there. A pair with a starting item is not swapped. 
+
+*Not with Swords: Wood Sword Only or Swordless.
 
 ### Swordlish
+The wooden-sword cave gives its sword only to a player holding N triforce pieces (starting pieces count), and its old man says how many. 
+
+The logic reaches the sword once N levels are won, or treats the white sword as the first sword. Swordlish removes the cave's extra candle (Extra Candles still adds the other one). 
+
+Random picks one of five per seed: 
+Normal, Wood Sword Only, No Wood Sword, Swordless or Swordlish. 
+
+*Needs Swords: Normal.
 
 ### Swordlish pieces (min/max)
+1-8 drop down selection 
 
 ### Offense Item Pacing
 
@@ -104,16 +131,23 @@ With Cave Shuffle: Dungeons Only this is Expanded Brackets, the other caves wher
 
 ### Do Not Segment Dungeons
 
-### Level 9 Entrance 
+### Level 9 Entrance: Triforces or Level-4 Sword
+
 Triforce pieces: the NPC at level 9's entrance lets you in with the triforce pieces, as always. 
 
 Level 4 sword: level 9 opens for a level-4 sword only; no triforce pieces are needed. 
 
 *Needs Add L4 Sword set to Level 2; AND the wooden sword in its cave.
 
-#### Triforces or Level-4 Sword
-
 ### Universal Drops v2.0 **beta**
+
+Universal drops that keep the feel of the dungeons without them: each level holds as many bombs,rupees, and keys as with Allow Universal Drops In Shapes off, spread over all its rooms that can hold one. 
+
+A room that can hold an item at its center puts it there half the time, and otherwise at a random one of its spots. 
+
+Each level's three other item spots are drawn per seed, among squares you can reach from every door. 
+
+*Shapes dungeons only; cannot be used with Allow Universal Drops In Shapes.
 
 ### Recorder Warping
 The logic may ask you to reach a dungeon by playing the recorder instead of using the raft, where the dungeon's door stands on a screen only the raft reaches. 
@@ -126,10 +160,15 @@ In a dungeon, playing the recorder kills every Pols Voice in the room.
 *By Stratoform
 
 ### Like-Like Eats Rupees
+A Like-Like drains rupees instead of eating the magical shield. 
+
+*By gzip.
 
 ### Oops All Enemies
+Every dungeon room's enemies come from one family, drawn room by room: Wizzrobes (red and blue), Keese (blue, red and dark) or Bouncers (Pols Voice and Vire). Rooms keep their enemy counts. Bosses, people, traps and Bubbles stay.
 
 ### Oops All Bosses
+Dodongos: every boss room in levels 1 to 8 holds Dodongos, triple or single, wherever its layout allows them; the few rooms that cannot keep their own boss. Level 9 is unchanged.
 
 ### Harder Bosses
 
@@ -160,6 +199,9 @@ In the dungeons, a room with blocks that can never hold an item draws its blocks
 Rooms without blocks (water, the entrance) look as before. Does nothing with Allow Universal Drops In Shapes on.
 
 ### Disable Custom Music
+For races: the Music setting offers only Off and Vanilla, so every racer plays with the game's own sound engine. 
+
+*Randomized music changes how often the game lags a little, so it could give one racer an edge over another. It changes nothing in the seed itself.
 
 ### Start With Full Health
 Loading a save file, and continuing or retrying after death, leaves every heart container full. 
