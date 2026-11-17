@@ -24,6 +24,15 @@ The letter joins the shuffled major items, and the letter cave offers whatever i
 Before the items are shuffled, each level's Triforce picks a spot among that level's major item spots: an item staircase, a major item's room, or its own room. It never leaves its level. The item it displaces takes the Triforce's old room, then the shuffle runs as usual under any Item Shuffle setting.
 
 ### Add L4 Sword
+Off: no level-4 sword. 
+
+Level 2: a new item staircase is added to level 2, holding one more sword upgrade. That sword joins the item shuffle, so it can end up anywhere. Collect all four sword upgrades, in any order, for a level-4 sword. 
+
+*Needs generated dungeon shapes. 
+
+Level 9: one more sword upgrade is added to level 9 as a floor item (a room item). Taken with the magical sword, it gives a level-4 sword. 
+
+*Needs Progressive Items turned ON.
 
 ### Shuffle Wood Sword
 The wood sword joins the shuffled major items, and its cave offers whatever item lands there (not Shuffle Wood Sword Cave, which moves the cave). A sword or the wand is always put in a cave you can walk into from the start: the wood sword cave, or the letter cave with Randomize Letter on when the wood sword cave's entrance is blocked.
@@ -37,8 +46,10 @@ The shop's own blue and red potions stay.
 *With a required item in the middle letter slot in the cave, the logic needs the letter to complete the seed.
 
 ### Four Potion Inventory
+You can carry four potions instead of two.
 
 ### Magical Boomerang Does 1 HP Damage
+The magical boomerang deals 1 HP of damage as well as stunning.
 
 ### Pegasus Boots
 
@@ -50,17 +61,12 @@ The shop's own blue and red potions stay.
 
 ### Offense Item Pacing
 
-How soon the swords must come. The logic asks for a number of swords before it counts a "
-              "dungeon's items, and counts sword items, not their tiers (the wooden sword is one). Earlier: 1 sword "
-              "for levels 1 to 4, 2 from level 5. Normal: 1 sword from level 3, 2 from level 7. Later: 1 sword "
-              "from level 5, 2 for level 9. 
-Off asks for none. Needs Swords: How soon the swords must come. The logic asks for a number of swords before it counts a dungeon's items, and counts sword items, not their tiers (the wooden sword is one). 
-
+How soon the swords must come. The logic asks for a number of swords before it counts a dungeon's items, and counts sword items, not their tiers (the wooden sword is one). 
 Earlier: 1 sword for levels 1 to 4, 2 from level 5. 
 Normal: 1 sword from level 3, 2 from level 7. 
-Later: 1 sword from level 5, 2 for level 9
+Later: 1 sword from level 5, 2 for level 9. 
 Off asks for none. 
-*Needs Swords: Normal
+*Needs Swords:Normal
 
 ### Defense Item Pacing
 
@@ -81,8 +87,11 @@ Six more cave screens near Westlake Mall and Casino Corner can only be reached b
 Seven more cave screens on West Death Mountain sit behind power-bracelet boulders.
 
 ### Randomize Lost Hills
+The Lost Hills' path is new. The hint shop that sells the path in the original game sells the new one, for 1 rupee; the screens beyond the maze need it in the logic.
 
 ### Randomize Dead Woods
+The Dead Woods' path is new. The hint shop that sells the path in the original game sells the new one, for 1 rupee; the screens beyond the maze need it in the logic. 
+The maze now lets you out to the south, so Add Lost Woods Shortcut is automatically enabled with it, leading the way west towards the grave.
 
 ### Expanded Dungeon Locations
 The nine dungeons are dealt onto 9 of 15 entrances: the first quest's nine and the second quest's six on other screens (2Q2, 2Q4, 2Q6, 2Q7, 2Q8 and 2Q9), so the recorder, raft, ladder or power bracelet may or may not be needed. 
@@ -96,6 +105,11 @@ With Cave Shuffle: Dungeons Only this is Expanded Brackets, the other caves wher
 ### Do Not Segment Dungeons
 
 ### Level 9 Entrance 
+Triforce pieces: the NPC at level 9's entrance lets you in with the triforce pieces, as always. 
+
+Level 4 sword: level 9 opens for a level-4 sword only; no triforce pieces are needed. 
+
+*Needs Add L4 Sword set to Level 2; AND the wooden sword in its cave.
 
 #### Triforces or Level-4 Sword
 
@@ -108,6 +122,8 @@ The logic may ask you to reach a dungeon by playing the recorder instead of usin
 
 ## Enemies
 ### Recorder Kills Dungeon Pols Voice
+In a dungeon, playing the recorder kills every Pols Voice in the room. 
+*By Stratoform
 
 ### Like-Like Eats Rupees
 
@@ -131,8 +147,12 @@ Level 1 is a little harder, Level 3 much harder.
 
 ## Miscellaneous
 ### Speed Up Dungeon Transitions
+No scroll delay between dungeon rooms. 
+*By fiskbit.
 
 ### Speed Up Heart Fill
+Fairies and potions refill hearts four times as fast. 
+*By snarfblam
 
 ### Highlight No-Drop Rooms
 In the dungeons, a room with blocks that can never hold an item draws its blocks in the level's other block color; every other room with blocks uses the usual one. No colors change, so in a level whose two block colors are the same the difference doesn't show. 
@@ -142,4 +162,16 @@ Rooms without blocks (water, the entrance) look as before. Does nothing with All
 ### Disable Custom Music
 
 ### Start With Full Health
+Loading a save file, and continuing or retrying after death, leaves every heart container full. 
+*By ShadowOne333, kalita-kun and gzip.
+
 ### Compass Chime
+With a level's compass, a chime plays when you enter a room that still holds an item you haven't collected: one that appears after a fight, or one down the room's stairway.
+
+### Item Counter Field
+
+The HUD's empty row under the rupees shows a chest, how many of the area's major items you have found, a second chest and the area's total: in a level, its rooms and item cellars, heart containers included whatever the item shuffle; on the overworld, the caves, the Armos and coast items and the shop wares in the item shuffle. Totals over 9 show in hexadecimal (A = 10). 
+*By Ultralavos.
+
+
+
