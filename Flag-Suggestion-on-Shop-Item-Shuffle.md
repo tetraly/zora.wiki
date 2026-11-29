@@ -1,1 +1,0 @@
-Have there be an option to force all important items into dungeons, so if you want offensive or defensive items they are associated to a cost instead of luck in finding them. 
